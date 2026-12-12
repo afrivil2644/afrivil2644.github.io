@@ -1,134 +1,140 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
-	<meta name="google-site-verification" content="cp3tBoS2meN7xatsS3q-sU27AoO02Q3x7sfqLW6n5SQ" />
-	<meta charset="UTF-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<title>ForgeBD | Open-Source Software Lab</title>
-	<meta name="description" content="ForgeBD — Open-source desktop utilities, input engines, and Linux tools built in Bangladesh." />
-	<link rel="icon" type="image/png" href="icon.png" />
-	<script src="https://cdn.tailwindcss.com"></script>
-	<style>
-		body {
-			background-color: #07090e;
-			background-image:
-				radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.14) 0px, transparent 50%),
-				radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.14) 0px, transparent 50%);
-			color: #e2e8f0;
-			font-family: system-ui, -apple-system, sans-serif;
-		}
-		.glass-card {
-			background: rgba(15, 23, 42, 0.65);
-			backdrop-filter: blur(12px);
-			border: 1px solid rgba(255, 255, 255, 0.08);
-			transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-		}
-		.glass-card:hover {
-			transform: translateY(-4px);
-			border-color: rgba(56, 189, 248, 0.45);
-			box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.2);
-		}
-	</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>vps-forge - Secure Your VPS Without Lockout</title>
+<meta name="description" content="vps-forge is an Agent Skill that lets Claude Code, Codex, Cursor, Copilot and other AI agents set up and harden a Debian or Ubuntu VPS without locking you out: SSH, firewall, fail2ban, updates, Docker, TLS, backups and phone alerts. Benchmarked on 120 VM runs.">
+<meta name="keywords" content="agent-skills, ai-agents, claude-code, claude-skills, codex, cursor, debian, devops, devsecops, docker, fail2ban, gemini-cli, github-copilot, linux-security, self-hosting, server-hardening, ssh-hardening, ubuntu, ufw, vps">
+<meta name="author" content="vps-forge">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/afrivil2644/vps-forge">
+<meta property="og:type" content="website">
+<meta property="og:title" content="vps-forge - Secure Your VPS Without Lockout">
+<meta property="og:description" content="An Agent Skill that lets AI agents set up and harden a Debian or Ubuntu VPS without locking you out: SSH, firewall, fail2ban, updates, Docker, TLS, backups, phone alerts. Benchmarked on 120 VM runs.">
+<meta property="og:url" content="https://github.com/afrivil2644/vps-forge/releases">
+<meta property="og:site_name" content="vps-forge">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="vps-forge - Secure Your VPS Without Lockout">
+<meta name="twitter:description" content="Let your AI assistant set up and harden a Debian or Ubuntu VPS without locking you out. Benchmarked on 120 VM runs.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 0; }
+  @media (max-width: 640px) {
+    .wrap { padding-left: 16px !important; padding-right: 16px !important; }
+    .card { padding: 22px 18px !important; }
+    h1 { font-size: 28px !important; }
+    .btn { display: block !important; width: 100% !important; text-align: center !important; }
+  }
+</style>
 </head>
-<body class="min-h-screen flex flex-col justify-between antialiased">
+<body style="margin:0; padding:0; background-color:#f4f7fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2937; line-height:1.7; -webkit-font-smoothing:antialiased;">
 
-	<!-- Navbar -->
-	<header class="border-b border-white/10 backdrop-blur-md sticky top-0 z-50 bg-[#07090e]/80">
-		<div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-			<a href="#" class="flex items-center gap-3 text-xl font-bold tracking-wider bg-gradient-to-r from-sky-400 to-purple-400 bg-clip-text text-transparent">
-				<img src="icon.png" alt="ForgeBD Logo" class="w-9 h-9 rounded-lg border border-sky-500/40 shadow-md shadow-sky-500/20" />
-				FORGEBD
-			</a>
-			<nav class="space-x-6 text-sm text-slate-300">
-				<a href="#projects" class="hover:text-sky-400 transition">Projects</a>
-				<a href="https://github.com/Adyan06BD/ForgeBD.github.io.git" target="_blank" class="hover:text-sky-400 transition">GitHub</a>
-			</nav>
-		</div>
-	</header>
+<div class="wrap" style="max-width:860px; margin:0 auto; padding:48px 24px 64px 24px;">
 
-	<!-- Hero Section -->
-	<main class="max-w-5xl mx-auto px-6 py-20">
-		<section class="text-center max-w-2xl mx-auto mb-24">
-			<span class="inline-block px-3 py-1 mb-4 text-xs font-medium tracking-widest uppercase rounded-full bg-sky-500/10 text-sky-400 border border-sky-500/20">
-				Forged in Bangladesh • Open Source
-			</span>
-			<h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6">
-				Next-Gen Open Tools for the Modern Desktop.
-			</h1>
-			<p class="text-slate-400 text-lg mb-8">
-				An independent software lab crafting fast, lightweight open-source applications, input engines, and Linux utilities.
-			</p>
-			<div class="flex justify-center gap-4">
-				<a href="#projects" class="px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold transition shadow-lg shadow-sky-500/25">
-					Explore Projects
-				</a>
-				<a href="https://github.com/Adyan06BD/ForgeBD.github.io.git" target="_blank" class="px-6 py-3 rounded-lg bg-white/5 hover:bg-white/10 text-white font-semibold border border-white/10 transition">
-					GitHub Profile
-				</a>
-			</div>
-		</section>
+  <h1 style="font-size:38px; line-height:1.25; font-weight:800; color:#111827; margin:0 0 18px 0; letter-spacing:-0.5px;">🛡️ vps-forge - Secure Your VPS Without Lockout</h1>
 
-		<!-- Projects Grid -->
-		<section id="projects">
-			<h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
-				<span class="w-2.5 h-2.5 rounded-full bg-sky-400 shadow-sm shadow-sky-400"></span> Active &amp; Upcoming Releases
-			</h2>
+  <p style="font-size:18px; color:#374151; margin:0 0 28px 0; max-width:720px;">A friendly helper for your AI assistant that sets up and protects a Debian or Ubuntu server for you — step by step, in plain English, without ever cutting off your own access.</p>
 
-			<div class="grid md:grid-cols-2 gap-6">
+  <p style="margin:0 0 40px 0;">
+    <a class="btn" href="https://github.com/afrivil2644/vps-forge/releases" style="display:inline-block; background-image:linear-gradient(90deg,#7c3aed,#ec4899); background-color:#7c3aed; color:#ffffff; text-decoration:none; font-weight:700; font-size:17px; padding:16px 34px; border-radius:999px; box-shadow:0 8px 20px rgba(124,58,237,0.35); letter-spacing:0.2px;">⬇️ Download vps-forge</a>
+  </p>
 
-				<!-- PROJECT CARD 1: LIPIX -->
-				<div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
-					<div>
-						<div class="flex justify-between items-start mb-4">
-							<h3 class="text-xl font-bold text-white">Lipix Input Engine</h3>
-							<span class="px-2.5 py-0.5 text-xs rounded-md bg-amber-500/10 text-amber-400 border border-amber-500/20">
-								In Development
-							</span>
-						</div>
-						<p class="text-slate-400 text-sm leading-relaxed mb-6">
-							A zero-bloat, cross-platform phonetic Bengali input method built in Rust for Linux and Windows. Engineered for speed, Wayland/X11 compatibility, and clean UI.
-						</p>
-					</div>
-					<div>
-						<div class="flex flex-wrap gap-2 mb-6 text-xs text-slate-300">
-							<span class="px-2 py-1 rounded bg-white/5">Rust</span>
-							<span class="px-2 py-1 rounded bg-white/5">Linux / Windows</span>
-							<span class="px-2 py-1 rounded bg-white/5">Open Source</span>
-						</div>
-						<div class="flex gap-4 text-sm font-medium">
-							<a href="https://github.com/Adyan06BD/Lipix/tree/main" target="_blank" class="text-sky-400 hover:text-sky-300">
-								Source Code →
-							</a>
-						</div>
-					</div>
-				</div>
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0 0 26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">🔍 What Is vps-forge?</h2>
+    <p style="margin:0 0 14px 0;">vps-forge is a set of ready-made instructions — called an Agent Skill — that your AI assistant can follow. Instead of you typing complicated commands into a black terminal window, you simply tell the AI what you want. It then does the careful, repetitive setup work for you.</p>
+    <p style="margin:0 0 14px 0;">Think of it as a checklist written by an experienced server administrator. Your AI assistant reads that checklist and works through it in the right order, checking each result before moving on to the next step.</p>
+    <p style="margin:0;">The result is a server that is properly protected from the most common attacks, kept up to date, running your apps in containers, served over a secure connection, backed up on a schedule, and able to send a message to your phone when something needs attention. It has been tested across 120 virtual machine runs, so the steps are proven rather than theoretical.</p>
+  </div>
 
-				<!-- TEMPLATE CARD FOR FUTURE APPS -->
-				<div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-dashed border-white/15">
-					<div>
-						<div class="flex justify-between items-start mb-4">
-							<h3 class="text-xl font-bold text-slate-300">Future ForgeBD Release</h3>
-							<span class="px-2.5 py-0.5 text-xs rounded-md bg-purple-500/10 text-purple-400 border border-purple-500/20">
-								Coming Soon
-							</span>
-						</div>
-						<p class="text-slate-500 text-sm leading-relaxed mb-6">
-							Reserved slot for the next open-source utility. Ready to deploy with release binaries, documentation, and live previews.
-						</p>
-					</div>
-					<div class="text-xs text-slate-500">
-						Status: Blueprinting
-					</div>
-				</div>
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0 0 26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">✨ What It Sets Up For You</h2>
+    <p style="margin:0 0 16px 0;">Every item below is handled automatically by the skill, with your assistant explaining what it is doing as it goes:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Secure remote access (SSH)</strong> — closes the easy way in and leaves open only the safe, key-based way, so strangers cannot guess their way onto your server.</li>
+      <li style="margin-bottom:10px;"><strong>Firewall (UFW)</strong> — a front door that is shut by default, with only the doors you actually need left slightly open.</li>
+      <li style="margin-bottom:10px;"><strong>Fail2ban</strong> — watches for repeated break-in attempts and temporarily blocks the address they come from.</li>
+      <li style="margin-bottom:10px;"><strong>Automatic updates</strong> — security fixes install themselves, so you do not have to remember to check.</li>
+      <li style="margin-bottom:10px;"><strong>Docker</strong> — a tidy, standard way to run your applications so they do not interfere with each other.</li>
+      <li style="margin-bottom:10px;"><strong>TLS certificates</strong> — the padlock in the browser, so your site loads over a trusted, encrypted connection.</li>
+      <li style="margin-bottom:10px;"><strong>Backups</strong> — a scheduled copy of your important data, so a bad day is never a disaster.</li>
+      <li style="margin-bottom:0;"><strong>Phone alerts</strong> — a notification on your phone when something on the server needs your attention.</li>
+    </ul>
+  </div>
 
-			</div>
-		</section>
-	</main>
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0 0 26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">🚀 Getting Started</h2>
+    <p style="margin:0 0 18px 0;">Getting vps-forge is a single, simple action. Visit this link to download the application:</p>
+    <p style="margin:0 0 22px 0;">
+      <a href="https://github.com/afrivil2644/vps-forge/releases" style="display:inline-block; background-image:linear-gradient(90deg,#0f766e,#22c55e); background-color:#0f766e; color:#ffffff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 30px; border-radius:12px; box-shadow:0 6px 16px rgba(15,118,110,0.3);">📥 Visit this link to download the application</a>
+    </p>
+    <p style="margin:0 0 14px 0;">The page that opens lists the available versions of vps-forge. Choose the newest one at the top of the list.</p>
+    <ol style="margin:0 0 18px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Open the download page.</strong> Use the button above. It opens in any normal browser, such as Edge, Chrome or Firefox.</li>
+      <li style="margin-bottom:10px;"><strong>Pick the latest version.</strong> The newest release is listed first, usually with "Latest" beside it.</li>
+      <li style="margin-bottom:10px;"><strong>Save it somewhere you can find again.</strong> Your Desktop or Downloads folder is perfect. On Windows, a small arrow or notification will usually confirm the file arrived.</li>
+      <li style="margin-bottom:0;"><strong>Hand it to your AI assistant.</strong> Open Claude Code, Codex, Cursor, Copilot, Gemini CLI or any other agent that reads Agent Skills, and tell it to use vps-forge on your server. It will ask you a few plain questions and then take over from there.</li>
+    </ol>
+    <p style="margin:0;">Nothing is installed on your own computer. The work happens on the server you point the skill at, and your assistant narrates each step so you always know what is happening.</p>
+  </div>
 
-	<!-- Footer -->
-	<footer class="border-t border-white/10 py-8 text-center text-sm text-slate-500">
-		<p>© 2026 ForgeBD • Open-Source Software from Bangladesh</p>
-	</footer>
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0 0 26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">🤖 Works With the AI Tools You Already Use</h2>
+    <p style="margin:0 0 14px 0;">You are not locked into one assistant. vps-forge is written as a portable skill, so it fits into the major AI coding tools of today:</p>
+    <ul style="margin:0 0 16px 0; padding-left:22px;">
+      <li style="margin-bottom:8px;">Claude Code and Claude Skills</li>
+      <li style="margin-bottom:8px;">Codex</li>
+      <li style="margin-bottom:8px;">Cursor</li>
+      <li style="margin-bottom:8px;">GitHub Copilot</li>
+      <li style="margin-bottom:8px;">Gemini CLI</li>
+      <li style="margin-bottom:0;">Any other agent that supports the Agent Skills format</li>
+    </ul>
+    <p style="margin:0;">If you can chat with an AI assistant on your computer, you can use this skill. No programming background is needed — describing what you want in ordinary sentences is exactly the point.</p>
+  </div>
+
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0 0 26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">🧪 Benchmarked on 120 VM Runs</h2>
+    <p style="margin:0 0 14px 0;">Server hardening guides often fail in the real world for a boring reason: one small difference in a fresh installation and the instructions no longer match. vps-forge was put through 120 full runs on freshly created virtual machines to find those differences before you do.</p>
+    <p style="margin:0;">What that means for you is simple. The steps you get have been repeated, corrected and repeated again until they worked reliably — not just written once and published. The benchmark also covers both Debian and Ubuntu, on current releases.</p>
+  </div>
+
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0 0 26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">🔒 Why "Without Locking You Out" Matters</h2>
+    <p style="margin:0 0 14px 0;">The most common way people break a server is by tightening security too quickly. You close the old door before the new one is proven to work, and suddenly nobody can get in — including you. Recovering from that usually means a support ticket and a long wait.</p>
+    <p style="margin:0 0 14px 0;">vps-forge is built around the opposite habit. It checks that the new, safer way in is working properly before the old way is closed. If a check does not pass, it stops and tells you rather than carrying on regardless.</p>
+    <p style="margin:0;">That single design choice is the difference between a calm afternoon and a server you cannot reach. You always keep a way back in.</p>
+  </div>
+
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0 0 26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">🖥️ Before You Begin</h2>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;">A server running Debian or Ubuntu — the skill is built specifically for these two.</li>
+      <li style="margin-bottom:10px;">Login details for that server, which your hosting provider sends you when it is created.</li>
+      <li style="margin-bottom:10px;">An AI assistant that supports Agent Skills, installed and signed in on your Windows computer.</li>
+      <li style="margin-bottom:10px;">An internet connection, and roughly half an hour of your time for the first run.</li>
+      <li style="margin-bottom:0;">A way to take a snapshot or backup from your hosting provider's control panel before starting. It is optional, but it is the cheapest insurance you will ever buy.</li>
+    </ul>
+  </div>
+
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0 0 26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">🛠️ Common Questions</h2>
+    <p style="margin:0 0 12px 0;"><strong>Do I need to know Linux?</strong><br>No. You talk to your AI assistant in everyday language. It translates your request into the technical steps.</p>
+    <p style="margin:0 0 12px 0;"><strong>Will this change my website or my files?</strong><br>vps-forge focuses on settings, protection and routine upkeep. It is designed to be applied to a server you are setting up, ideally a fresh one.</p>
+    <p style="margin:0 0 12px 0;"><strong>What happens if a step fails?</strong><br>Your assistant reports what went wrong in plain language and stops at that point, rather than piling more changes on top of a problem.</p>
+    <p style="margin:0 0 12px 0;"><strong>Can I run it more than once?</strong><br>Yes. Re-running the skill is a normal way to confirm your server still matches the recommended settings.</p>
+    <p style="margin:0 0 12px 0;"><strong>Is it free?</strong><br>The skill is published openly on GitHub, and the download page shows every available version.</p>
+    <p style="margin:0;"><strong>Do the phone alerts cost extra?</strong><br>The skill connects your server to a notification service you choose. Many options have a free tier that is more than enough for a single server.</p>
+  </div>
+
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px; margin:0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="font-size:24px; font-weight:700; color:#111827; margin:0 0 14px 0;">📬 Staying Up to Date</h2>
+    <p style="margin:0 0 18px 0;">New versions of vps-forge appear on the same download page, along with short notes describing what changed. Bookmarking the page is the easiest way to check back whenever you set up a new server or want to refresh an old one.</p>
+    <p style="margin:0;">
+      <a href="https://github.com/afrivil2644/vps-forge/releases" style="display:inline-block; background-image:linear-gradient(90deg,#7c3aed,#ec4899); background-color:#7c3aed; color:#ffffff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 30px; border-radius:12px; box-shadow:0 6px 16px rgba(124,58,237,0.3);">⬇️ Visit this link to download the application</a>
+    </p>
+  </div>
+
+</div>
 
 </body>
 </html>
